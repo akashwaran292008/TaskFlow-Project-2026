@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Team Task Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">TaskFlow</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#login" class="login-btn">Login</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Manage Your Team Tasks Easily</h1>
+
+            <p>
+                Organize tasks, manage your team,
+                track progress and improve productivity
+                with TaskFlow.
+            </p>
+
+            <a href="#features" class="start-btn">
+                Get Started
+            </a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+
+        <h2>Our Features</h2>
+
+        <p class="section-description">
+            Everything you need to manage your team efficiently.
+        </p>
+
+        <div class="feature-container">
+
+            <div class="card">
+                <div class="icon">📋</div>
+                <h3>Task Management</h3>
+                <p>Create, assign and manage daily tasks easily.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">👥</div>
+                <h3>Team Management</h3>
+                <p>Manage team members and assign responsibilities.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📊</div>
+                <h3>Progress Tracking</h3>
+                <p>Monitor pending and completed tasks.</p>
+            </div>
+
+        </div>
+    </section>
+
+<!-- Task Management Section -->
+<section class="tasks" id="tasks">
+
+    <h2>Task Management</h2>
+    <p>Add and manage your daily tasks easily.</p>
+
+    <div class="task-input">
+        <input type="text" id="taskInput"
+        placeholder="Enter your task">
+
+        <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+</section>
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About TaskFlow</h2>
+
+        <p>
+            TaskFlow is a team task management platform
+            designed to simplify teamwork, organize
+            responsibilities and track project progress.
+        </p>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Get In Touch</h2>
+        <p>Organize your work and achieve your goals with TaskFlow.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 TaskFlow. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
